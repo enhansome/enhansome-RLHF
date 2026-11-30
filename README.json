@@ -55,10 +55,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T01:39:15Z",
-                    "open_issues": 444,
+                    "open_issues": 457,
                     "owner": "OpenRLHF",
                     "repo": "OpenRLHF",
-                    "stars": 10190,
+                    "stars": 10191,
                     "topics": [
                       "large-language-models",
                       "proximal-policy-optimization",
@@ -176,10 +176,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T01:39:15Z",
-                    "open_issues": 444,
+                    "open_issues": 457,
                     "owner": "OpenRLHF",
                     "repo": "OpenRLHF",
-                    "stars": 10190,
+                    "stars": 10191,
                     "topics": [
                       "large-language-models",
                       "proximal-policy-optimization",
@@ -463,11 +463,11 @@
                     "id": 881221486,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T02:48:32Z",
-                    "open_issues": 1592,
+                    "last_commit": "2026-11-30T12:29:58Z",
+                    "open_issues": 1583,
                     "owner": "verl-project",
                     "repo": "verl",
-                    "stars": 24397,
+                    "stars": 24416,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:09.696Z"
@@ -1336,7 +1336,7 @@
                     "open_issues": 48,
                     "owner": "openai",
                     "repo": "human-eval",
-                    "stars": 3435,
+                    "stars": 3434,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:09.696Z"
@@ -1364,7 +1364,7 @@
                     "open_issues": 87,
                     "owner": "OptimalScale",
                     "repo": "LMFlow",
-                    "stars": 8481,
+                    "stars": 8482,
                     "topics": [
                       "chatgpt",
                       "deep-learning",
@@ -1486,7 +1486,7 @@
                     "open_issues": 60,
                     "owner": "zai-org",
                     "repo": "ImageReward",
-                    "stars": 1710,
+                    "stars": 1711,
                     "topics": [
                       "diffusion-models",
                       "generative-model",
@@ -1519,7 +1519,7 @@
                     "open_issues": 262,
                     "owner": "chenfei-wu",
                     "repo": "TaskMatrix",
-                    "stars": 33879,
+                    "stars": 33873,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:09.696Z"
@@ -1734,7 +1734,7 @@
                     "open_issues": 879,
                     "owner": "google-research",
                     "repo": "bert",
-                    "stars": 40018,
+                    "stars": 40017,
                     "topics": [
                       "google",
                       "natural-language-processing",
@@ -1796,7 +1796,7 @@
                     "open_issues": 48,
                     "owner": "openai",
                     "repo": "human-eval",
-                    "stars": 3435,
+                    "stars": 3434,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:09.696Z"
@@ -2424,11 +2424,11 @@
             "id": 881221486,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T02:48:32Z",
-            "open_issues": 1592,
+            "last_commit": "2026-11-30T12:29:58Z",
+            "open_issues": 1583,
             "owner": "verl-project",
             "repo": "verl",
-            "stars": 24397,
+            "stars": 24416,
             "topics": []
           },
           "first_seen": "2026-08-28T20:25:09.696Z"
@@ -2445,11 +2445,11 @@
             "id": 250510075,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T09:34:37Z",
-            "open_issues": 279,
+            "last_commit": "2026-11-30T21:39:33Z",
+            "open_issues": 291,
             "owner": "huggingface",
             "repo": "trl",
-            "stars": 19860,
+            "stars": 19868,
             "topics": []
           },
           "first_seen": "2026-08-28T20:25:09.696Z"
@@ -2467,10 +2467,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T01:39:15Z",
-            "open_issues": 444,
+            "open_issues": 457,
             "owner": "OpenRLHF",
             "repo": "OpenRLHF",
-            "stars": 10190,
+            "stars": 10191,
             "topics": [
               "large-language-models",
               "proximal-policy-optimization",
@@ -2528,7 +2528,7 @@
             "open_issues": 333,
             "owner": "deepspeedai",
             "repo": "DeepSpeedExamples",
-            "stars": 6840,
+            "stars": 6839,
             "topics": []
           },
           "first_seen": "2026-08-28T20:25:09.696Z"
@@ -2791,7 +2791,7 @@
             "id": 258270256,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T03:25:43Z",
+            "last_commit": "2026-11-30T16:33:49Z",
             "open_issues": 1,
             "owner": "davidjurgens",
             "repo": "potato",
@@ -2897,7 +2897,7 @@
                 "open_issues": 20,
                 "owner": "PKU-Alignment",
                 "repo": "safe-rlhf",
-                "stars": 1625,
+                "stars": 1626,
                 "topics": [
                   "ai-safety",
                   "alpaca",
@@ -3014,7 +3014,7 @@
             "open_issues": 4,
             "owner": "agi-templar",
             "repo": "Stable-Alignment",
-            "stars": 356,
+            "stars": 355,
             "topics": []
           },
           "first_seen": "2026-08-28T20:25:09.696Z"
@@ -3024,7 +3024,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:10:30.575Z",
+    "last_updated": "2026-11-30T21:40:36.803Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of reinforcement learning with human feedback resources (continually updated)",
